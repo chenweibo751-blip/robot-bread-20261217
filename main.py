@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Write the proud robot baker picture to /output/entry.png.
+Revision: loaf bigger than the robot sells the pride.
 
 The frozen moment: a tiny kitchen robot, dusted head to toe in
 flour with a flour handprint on its belly and its chef hat squashed
